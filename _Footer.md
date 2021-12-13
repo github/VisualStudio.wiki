@@ -1,0 +1,1 @@
+Is it intended, that any logged user may add footer to your Wiki page?
